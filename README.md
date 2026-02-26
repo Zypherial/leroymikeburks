@@ -1,6 +1,6 @@
 # Hi, I'm Michael 👋
 
-Aspiring JavaScript / React / Full Stack dev building real-world projects with Cursor, Vite, and GitHub.
+Aspiring JS / TS / React / Full Stack dev building real-world projects with Cursor, Vite, and GitHub.
 
 ## 🚀 What I'm working on
 - Judgy Tenant – Vite + React app for rating landlords/apartments.
@@ -9,6 +9,7 @@ Aspiring JavaScript / React / Full Stack dev building real-world projects with C
 
 ## 🛠 Tech
 - JavaScript, HTML, CSS
+- TypeScript
 - React (with Vite)
 - Git & GitHub
 - More to come
